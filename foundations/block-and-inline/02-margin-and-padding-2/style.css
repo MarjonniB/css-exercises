@@ -1,20 +1,45 @@
-body {
+h1, body {
   background: gray;
   font-family: sans-serif;
+  font-size: 16px;
+
+  
 }
 
 .card {
   width: 400px;
   background: white;
-  margin: 16px auto;
+  margin: 10px auto;
+  padding: 10px;
+  
+  
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  padding: 10px;
+  margin-top: 10px;
 }
+
+.content,
+.button-container {
+  background: dodgerblue;
+  margin-top: 10px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
 
 button {
   background: white;
+  padding: 5px;
+  display: block;
+  margin: auto;  
 }
+
+.button-container {
+    text-align: center;
+    padding: 10px;
+  }
