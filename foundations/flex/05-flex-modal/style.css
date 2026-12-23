@@ -20,6 +20,7 @@ body {
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  padding: 10px;
 }
 
 .icon {
@@ -31,8 +32,11 @@ body {
   height: 42px;
   border-radius: 50%;
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
+  margin-top: 10px;
 }
 
 .close-button {
@@ -48,6 +52,7 @@ body {
   justify-content: center;
   border: 1px solid #eee;
   padding: 0;
+  flex-shrink: 0;
 }
 
 button {
@@ -60,6 +65,7 @@ button.continue {
   background: royalblue;
   border: 1px solid royalblue;
   color: white;
+  margin-right: 5px;
 }
 
 button.cancel {
@@ -67,3 +73,51 @@ button.cancel {
   border: 1px solid #ddd;
   color: royalblue;
 }
+
+.container{
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+  
+  
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: larger;
+  text-align: start;
+
+ 
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  padding-top: 5px;
+}
+
+div.modal {
+  display: flex;
+  justify-content: end;
+  align-items: start;
+
+}
+
+/* 
+div.container button.cancel, button.continue{
+background-color: #333;
+display: flex;
+flex: 1;
+flex-direction: row;
+} */
+
+
+.buttons{
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  margin-top: 20px;
+}
+
